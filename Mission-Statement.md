@@ -5,13 +5,16 @@ Hold a local, invitation-only (?) HackWeek focused on [OOI](http://oceanobservat
  
 * 30-ish people
 * Focus on local participants to minimize costs
-* 5 days (?)
+* 3-5 days (?)
 
 # Funding
 
-Internal
+Internal:
 
 * UW School of O?
 
+External:
+
+* COL? NSF?
 
  

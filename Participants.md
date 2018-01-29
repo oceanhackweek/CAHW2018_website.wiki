@@ -46,4 +46,4 @@
 
 # Oregon State
  
- * Craid Risien (virtual)
+ * Craig Risien (virtual)

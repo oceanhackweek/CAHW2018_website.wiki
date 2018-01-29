@@ -17,7 +17,7 @@
 # UW APL
 
  * Wu-Jung Lee
- * Aaron Marburg
+ * __[Aaron Marburg](http://staff.washington.edu/amarburg/site/)__ (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).   Interests:   Video and image processing, algorithmic scaling.
  * Eric McRae
  * Mike Harrington
  * Guangyu Xu

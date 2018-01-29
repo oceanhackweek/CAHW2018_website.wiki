@@ -1,0 +1,5 @@
+The “Hack Week” model has emerged within the data science community as a powerful approach for sharing technical expertise and building an inclusive and cohesive user community, particularly in sciences that require not only domain-specific knowledge but also effective computational data analysis workflows. This is an excellent match for the overarching goal of the Ocean Observatories Initiative (OOI), from which the continuous flow of publicly-available data collected by hundreds of instruments has created great opportunities for scientific discovery through data- and computation-intensive analyses.
+
+To know more about the Hack Week model, check out this paper:
+
+**Hack Weeks as a model for Data Science Education and Collaboration**. (2017). D Huppenkothen, A Arendt, DW Hogg, K Ram, J VanderPlas, A Rokem, [arXiv:1711.00028 [physics.ed-ph]](https://arxiv.org/abs/1711.00028)!

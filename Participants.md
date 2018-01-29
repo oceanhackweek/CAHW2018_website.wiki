@@ -21,7 +21,8 @@
  * Wu-Jung Lee
  * Eric McRae
  * __[Aaron Marburg](http://staff.washington.edu/amarburg/site/)__ (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).   Interests:   Video and image processing, algorithmic scaling.  See [our work](http://oceanobservatories.org/2017/09/new-computer-vision-routine-developed-for-camhd-time-lapse/) with CamHD.
- * Don Setiawan
+ * Don Setiawan [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lsetiawan)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/landungsetiawan)
  * Guangyu Xu
 
 

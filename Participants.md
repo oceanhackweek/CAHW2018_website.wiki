@@ -1,51 +1,30 @@
-## UW School of Oceanography
-
- * Christian Baillard
- * Chris Berthiaume
- * Katie Bigham
- * Sophie Clayton
- * Erica Escajeda
- * Vaugh Iverson
- * Aidan Johnson
- * Orest Kawka
- * Deb Kelley
- * Robert Levine
- * Aaron Mau
- * Sasha Seroy
- * Allison Smith
-
-## UW APL
-
- * James Girton
- * Mike Harrington
- * __[Wu-Jung Lee](https://leewujung.github.io/)__ [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) -- Acoustics & sensing by humans and animals, with applications in ocean observation.
+ * Shima Abadi (UW Bothell)
+ * Christian Baillard (UW School of Oceanography)
+ * Chris Berthiaume (UW School of Oceanography)
+ * Katie Bigham (UW School of Oceanography)
+ * Sophie Clayton (UW School of Oceanography)
+ * Erica Escajeda (UW School of Oceanography)
+ * Rob Fatland (UW eScience)
+ * James Girton (UW Applied Physics Lab)
+ * Cheryl Greengrove (UW Tacoma)
+ * Mike Harrington (UW Applied Physics Lab)
+ * Vaugh Iverson (UW School of Oceanography)
+ * Aidan Johnson (UW School of Oceanography)
+ * Orest Kawka (UW School of Oceanography)
+ * Deb Kelley (UW School of Oceanography)
+ * Friedrich Knuth (Rutgers)
+ * [Wu-Jung Lee](https://leewujung.github.io/) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) (UW Applied Physics Lab) Acoustics & sensing by humans and animals, with applications in ocean observation.[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) 
+ * Robert Levine (UW School of Oceanography)
+ * [Aaron Marburg](http://staff.washington.edu/amarburg/site/) (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).  (UW Applied Physics Lab)  Interests:   Video and image processing, algorithmic scaling.  See [our work](http://oceanobservatories.org/2017/09/new-computer-vision-routine-developed-for-camhd-time-lapse/) with CamHD.
+ * Aaron Mau (UW School of Oceanography)
  * Eric McRae
- * __[Aaron Marburg](http://staff.washington.edu/amarburg/site/)__ (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).   Interests:   Video and image processing, algorithmic scaling.  See [our work](http://oceanobservatories.org/2017/09/new-computer-vision-routine-developed-for-camhd-time-lapse/) with CamHD.
+ * Craig Risien (Oregon State)
+ * Sasha Seroy (UW School of Oceanography)
  * Don Setiawan [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lsetiawan)
-[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/landungsetiawan)
- * Guangyu Xu
-
-
-## UW Bothell
-
- * Shima Abadi
-
-## UW Tacoma
-
- * Cheryl Greengrove
-
-## UW eScience
-
- * Rob Fatland
- * Valentina Staneva
- * Amanda Tan
-
-## Rutgers
-
- * Friedrich Knuth
- * Mike Smith
- * Mike Vardaro
-
-## Oregon State
- 
- * Craig Risien (remote participation)
+[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/landungsetiawan) (UW Applied Physics Lab)
+ * Allison Smith (UW School of Oceanography)
+ * Mike Smith (Rutgers)
+ * Valentina Staneva (UW eScience)
+ * Amanda Tan (UW eScience)
+ * Mike Vardaro (Rutgers)
+ * Guangyu Xu  (UW Applied Physics Lab)

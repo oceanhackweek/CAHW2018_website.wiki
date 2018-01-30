@@ -1,4 +1,4 @@
-# UW School of Oceanography
+## UW School of Oceanography
 
  * Christian Baillard
  * Chris Berthiaume
@@ -14,11 +14,11 @@
  * Sasha Seroy
  * Allison Smith
 
-# UW APL
+## UW APL
 
  * James Girton
  * Mike Harrington
- * __[Wu-Jung Lee](https://leewujung.github.io/)__ [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) Interests: Acoustics & sensing by humans and animals, with applications in ocean observation.
+ * __[Wu-Jung Lee](https://leewujung.github.io/)__ [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) -- Acoustics & sensing by humans and animals, with applications in ocean observation.
  * Eric McRae
  * __[Aaron Marburg](http://staff.washington.edu/amarburg/site/)__ (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).   Interests:   Video and image processing, algorithmic scaling.  See [our work](http://oceanobservatories.org/2017/09/new-computer-vision-routine-developed-for-camhd-time-lapse/) with CamHD.
  * Don Setiawan [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lsetiawan)
@@ -26,25 +26,26 @@
  * Guangyu Xu
 
 
-# UW Bothell
+## UW Bothell
 
  * Shima Abadi
 
-# UW Tacoma
+## UW Tacoma
 
  * Cheryl Greengrove
 
-# UW eScience
+## UW eScience
 
  * Rob Fatland
  * Valentina Staneva
  * Amanda Tan
 
-# Rutgers
+## Rutgers
 
  * Friedrich Knuth
+ * Mike Smith
  * Mike Vardaro
 
-# Oregon State
+## Oregon State
  
- * Craig Risien (virtual)
+ * Craig Risien (remote participation)

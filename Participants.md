@@ -18,7 +18,7 @@
 
  * James Girton
  * Mike Harrington
- * Wu-Jung Lee
+ * __[Wu-Jung Lee](https://leewujung.github.io/)__ [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) Interests: Acoustics & sensing by humans and animals, with applications in ocean observation.
  * Eric McRae
  * __[Aaron Marburg](http://staff.washington.edu/amarburg/site/)__ (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).   Interests:   Video and image processing, algorithmic scaling.  See [our work](http://oceanobservatories.org/2017/09/new-computer-vision-routine-developed-for-camhd-time-lapse/) with CamHD.
  * Don Setiawan [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lsetiawan)

@@ -4,7 +4,7 @@
  * Katie Bigham (UW School of Oceanography)
  * Sophie Clayton (UW School of Oceanography)
  * Erica Escajeda (UW School of Oceanography)
- * [Rob Fatland](https://robfatland.github.io/) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/robfatland) (UW eScience, UW IT) Director of Cloud Research Computing; interests: research acceleration, mathematics outreach, subglacial hydrology, DOM forensics in the GCC
+ * [Rob Fatland](https://robfatland.github.io/) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/robfatland) (UW eScience, UW IT) Director of Cloud Research Computing; interests include research acceleration via public cloud, mathematics outreach, subglacial hydrology and DOM forensics in the global carbon cycle. 
  * James Girton (UW Applied Physics Lab)
  * Cheryl Greengrove (UW Tacoma)
  * Mike Harrington (UW Applied Physics Lab)

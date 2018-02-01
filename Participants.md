@@ -12,7 +12,7 @@
  * Aidan Johnson (UW School of Oceanography)
  * Orest Kawka (UW School of Oceanography)
  * Deb Kelley (UW School of Oceanography)
- * [Friedrich Knuth](https://marine.rutgers.edu/main/friedrich-knuth) (Rutgers Department of Marine and Coastal Sciences) OOI Cabled Array Data Evaluator; Interests: Geophysical Data Analysis, Distributed Sensor Networks, Ocean Observation Science [![github icon](https://github.com/friedrichknuth)
+ * [Friedrich Knuth](https://marine.rutgers.edu/main/friedrich-knuth) (Rutgers Department of Marine and Coastal Sciences) OOI Cabled Array Data Evaluator; Interests: Geophysical Data Analysis, Distributed Sensor Networks, Ocean Observation Science [![github icon](https://github.com/friedrichknuth)]
  * [Wu-Jung Lee](https://leewujung.github.io/) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) (UW Applied Physics Lab) Acoustics & sensing by humans and animals, with applications in ocean observation.[![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/leewujung) 
  * Robert Levine (UW School of Oceanography)
  * [Aaron Marburg](http://staff.washington.edu/amarburg/site/) (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).  (UW Applied Physics Lab)  Interests:   Video and image processing, algorithmic scaling.  See [our work](http://oceanobservatories.org/2017/09/new-computer-vision-routine-developed-for-camhd-time-lapse/) with CamHD.

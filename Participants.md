@@ -25,6 +25,6 @@
  * Allison Smith (UW School of Oceanography)
  * Mike Smith (Rutgers)
  * Valentina Staneva (UW eScience)
- * Amanda Tan (UW eScience)
+ * Amanda Tan Lehr (UW eScience) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/atlehr); [Website](http://cloudmaven.org) 
  * Mike Vardaro (Rutgers)
  * Guangyu Xu  (UW Applied Physics Lab)

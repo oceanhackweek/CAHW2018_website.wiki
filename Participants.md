@@ -1,5 +1,5 @@
  * Shima Abadi (UW Bothell)
- * Christian Baillard (UW School of Oceanography)
+ * [Christian Baillard](https://sites.google.com/site/christianbaillard/) (UW School of Oceanography) Seismologist (Interests: From Data processing to tectonic interpretations on Ridges, Collision and Subduction zones)
  * Chris Berthiaume (UW School of Oceanography)
  * Katie Bigham (UW School of Oceanography)
  * Sophie Clayton (UW School of Oceanography)

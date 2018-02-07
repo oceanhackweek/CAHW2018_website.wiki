@@ -3,6 +3,7 @@
  * Chris Berthiaume (UW School of Oceanography)
  * Katie Bigham (UW School of Oceanography)
  * Sophie Clayton (UW School of Oceanography)
+ * [Jamie Collins](http://jamesrco.github.io)
  * Tim Crone (Lamont-Doherty Earth Observatory)
  * Erica Escajeda (UW School of Oceanography)
  * [Rob Fatland](https://robfatland.github.io/) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/robfatland) (UW eScience, UW IT) Director of Cloud Research Computing; interests include research acceleration via public cloud, mathematics outreach, subglacial hydrology and DOM forensics in the global carbon cycle. 

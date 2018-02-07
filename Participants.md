@@ -18,7 +18,7 @@
  * Robert Levine (UW School of Oceanography)
  * [Aaron Marburg](http://staff.washington.edu/amarburg/site/) (also [here](http://apl.washington.edu/people/profile.php?last_name=Marburg&first_name=Aaron)).  (UW Applied Physics Lab)  Interests:   Video and image processing, algorithmic scaling.  See [our work](http://oceanobservatories.org/2017/09/new-computer-vision-routine-developed-for-camhd-time-lapse/) with CamHD.
  * Aaron Mau (UW School of Oceanography)
- * [Eric McRae](http://www.apl.washington.edu/people/profile.php?last_name=McRae&first_name=Eric)(UW Applied Physics Lab) * [Eric McRae](http://www.apl.washington.edu/people/profile.php?last_name=McRae&first_name=Eric) (UW Applied Physics Lab) I am a EE responsible for the hardware and software on the CA Vertical Mooring and Shallow Profiler. I see lots of science data and even more engineering telemetry from these platforms.
+ * [Eric McRae] (http://www.apl.washington.edu/people/profile.php?last_name=McRae&first_name=Eric)(UW Applied Physics Lab)  I am a EE responsible for the hardware and software on the CA Vertical Mooring and Shallow Profiler. I see lots of science data and even more engineering telemetry from these platforms.
  * Craig Risien (Oregon State)
  * Sasha Seroy (UW School of Oceanography)
  * Don Setiawan [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lsetiawan)

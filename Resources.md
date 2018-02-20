@@ -1,3 +1,16 @@
 Data Science Tools Setup (Git&Github, nano editor, Anaconda Python):
 
 https://uwescience.github.io/2018-01-08-uw/#setup
+
+Python Review:
+
+http://swcarpentry.github.io/python-novice-inflammation/
+
+NumPy for Matlab users:
+
+https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html
+
+Various eScience Institute Tutorials:
+
+https://github.com/uwescience/eScience_tutorials/blob/master/README.md
+

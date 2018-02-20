@@ -10,3 +10,6 @@ https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html
 Various eScience Institute Tutorials:
 https://github.com/uwescience/eScience_tutorials/blob/master/README.md
 
+Scipy Conference 2017 videos:
+https://www.youtube.com/playlist?list=PLYx7XA2nY5GfdAFycPLBdUDOUtdQIVoMf
+

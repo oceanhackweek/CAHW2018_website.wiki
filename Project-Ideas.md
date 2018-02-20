@@ -7,7 +7,7 @@
 
 * Watch the story of the water column unfold in real time. Plot multiple profiler datasets together on a time vs depth plot. Color points by value. Update continuously as new data comes in.
 
-* Create 3D visualization of diffuse fluid plume being measured by 3D thermistor array. 
+### Create 3D visualization of diffuse fluid plume being measured by 3D thermistor array. 
   * Rob notes a fun idea; it may be outside scope but just for the sake of sharing
     * This is something I’d do if I stumbled upon a little extra time
     * Select a temperature T on which to base an isotherm
@@ -24,13 +24,20 @@
     * ...and of course loop it in time
     * It occurs to me a cold boundary would be helpful
 
-* Instrument discovery, data grab, intercomparison
-  * Five data resources: 
-    * CA-FK-M2M is Cabled Array M2M data access per Friedrich Knuth
-    * GLODAP is a NOAA resource: Global ocean volumetric time series 
-    * CMR: MSLA is a NASA resource, really OSU, mean sea level anomaly
-    * CMR: MODIS CHL-A is a NASA resource, surface chlorophyll
-    * ECCO2: JPL-curated global volumetric currents
-    * ARGO: Drifter array
-  * How would one go about finding that these things exist?
-    * With applicability to other such resources
+### Instrument discovery, data grab, intercomparison
+
+* Five data resources: 
+  * CA-FK-M2M is Cabled Array M2M data access per Friedrich Knuth
+  * GLODAP is a NOAA resource: Global ocean volumetric time series 
+  * CMR: MSLA is a NASA resource, really OSU, mean sea level anomaly
+  * CMR: MODIS CHL-A is a NASA resource, surface chlorophyll
+  * ECCO2: JPL-curated global volumetric currents
+  * ARGO: Drifter array
+* How would one go about finding that these things exist?
+  * With applicability to other such resources
+* How would one connect with and query the respective archives?
+  *Emphasis on automated mechanisms
+  * Excoriations for systems that do not support automation
+* Now I have the data… how do I examine it?
+* Now I know how the data works… How do I intercompare?
+* Now that I know how to intercompare… what are some interesting questions? 

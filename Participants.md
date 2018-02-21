@@ -24,7 +24,7 @@
  * Sasha Seroy (UW School of Oceanography)
  * Don Setiawan [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lsetiawan)
 [![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/landungsetiawan) (UW Applied Physics Lab)
- * [Allison Smith](http://www.kallisonsmith.us/) [Github](https://github.com/kallisons) (UW School of Oceanography) I am interested in using OOI data to study marine ecosystems.
+ * [Allison Smith](http://www.kallisonsmith.us/) (UW School of Oceanography) [Github](https://github.com/kallisons) I am interested in using OOI data to study marine ecosystems.
  * Mike Smith (Rutgers)
  * Valentina Staneva (UW eScience)
  * [Amanda Tan Lehr](http://cloudmaven.org) (UW eScience) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/atlehr)

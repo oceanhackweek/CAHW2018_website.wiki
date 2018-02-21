@@ -28,5 +28,5 @@
  * Mike Smith (Rutgers)
  * Valentina Staneva (UW eScience)
  * [Amanda Tan Lehr](http://cloudmaven.org) (UW eScience) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/atlehr)
- * [Mike Vardaro](https://marine.rutgers.edu/main/michael-f-vardaro) (Rutgers)
+ * [Mike Vardaro](https://marine.rutgers.edu/main/michael-f-vardaro) (Rutgers) I am the OOI Data Manager, here to assist in data discovery and delivery for the Hack Week. My background is in deep-sea biology and observatory science, and I started on OOI in 2011 as a project scientist. I now work with a small team at Rutgers to ensure delivery, consistency, and quality of the OOI data.
  * Guangyu Xu  (UW Applied Physics Lab)

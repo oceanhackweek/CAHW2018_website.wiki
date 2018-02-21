@@ -22,8 +22,8 @@
  * [Eric McRae](http://www.apl.washington.edu/people/profile.php?last_name=McRae&first_name=Eric) (UW Applied Physics Lab)  I am a EE responsible for the hardware and software on the CA Vertical Mooring and Shallow Profiler. I see lots of science data and even more engineering telemetry from these platforms.
  * Craig Risien (Oregon State)
  * Sasha Seroy (UW School of Oceanography)
- * Don Setiawan [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/lsetiawan)
-[![linkedin icon](https://geohackweek.github.io/img/linkedin-black.png)](https://www.linkedin.com/in/landungsetiawan) (UW Applied Physics Lab)
+ * Don Setiawan [![github icon](https://geohackweek.github.io/ghw2016/img/github-black.png)](https://github.com/lsetiawan)
+[![linkedin icon](https://geohackweek.github.io/ghw2016/img/linkedin-black.png)](https://www.linkedin.com/in/landungsetiawan) (UW Applied Physics Lab)
  * [Allison Smith](http://www.kallisonsmith.us/) (UW School of Oceanography) ([Github](https://github.com/kallisons)) I am interested in using OOI data to study marine ecosystems.
  * Mike Smith (Rutgers)
  * Valentina Staneva (UW eScience)

@@ -28,5 +28,5 @@
  * Mike Smith (Rutgers)
  * Valentina Staneva (UW eScience)
  * [Amanda Tan Lehr](http://cloudmaven.org) (UW eScience) [![github icon](https://geohackweek.github.io/img/github-black.png)](https://github.com/atlehr)
- * Mike Vardaro (Rutgers)
+ * [Mike Vardaro](https://marine.rutgers.edu/main/michael-f-vardaro) (Rutgers)
  * Guangyu Xu  (UW Applied Physics Lab)

@@ -1,6 +1,9 @@
 More information on the Cabled Array:
 [UW Interactiveoceans website](http://interactiveoceans.washington.edu/).
 
+OOI Community Tools and Datasets:
+[OOI Main Website](http://oceanobservatories.org/community-tools/)
+
 Data Science Tools Setup (Git&Github, nano editor, Anaconda Python):
 https://uwescience.github.io/2018-01-08-uw/#setup
 

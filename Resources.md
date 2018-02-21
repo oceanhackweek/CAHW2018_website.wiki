@@ -13,6 +13,9 @@ http://swcarpentry.github.io/git-novice/
 NumPy for Matlab users:
 https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html
 
+Git CheatSheet:
+https://services.github.com/on-demand/downloads/github-git-cheat-sheet.pdf
+
 Various eScience Institute Tutorials:
 https://github.com/uwescience/eScience_tutorials/blob/master/README.md
 

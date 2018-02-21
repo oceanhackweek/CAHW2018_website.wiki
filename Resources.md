@@ -28,3 +28,5 @@ https://github.com/uwescience/eScience_tutorials/blob/master/README.md
 Scipy Conference 2017 videos:
 https://www.youtube.com/playlist?list=PLYx7XA2nY5GfdAFycPLBdUDOUtdQIVoMf
 
+Chris Albon (Chief Data Scientist at BRCK) Tutorials (used by Friedrich in his presentation):
+[Data Wrangling and Visualization Tutorials](https://chrisalbon.com/)

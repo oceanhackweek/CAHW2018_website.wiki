@@ -7,6 +7,9 @@ https://uwescience.github.io/2018-01-08-uw/#setup
 Python Review:
 http://swcarpentry.github.io/python-novice-inflammation/
 
+Git/Github Review:
+http://swcarpentry.github.io/git-novice/
+
 NumPy for Matlab users:
 https://docs.scipy.org/doc/numpy-dev/user/numpy-for-matlab-users.html
 

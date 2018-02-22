@@ -30,3 +30,6 @@ https://www.youtube.com/playlist?list=PLYx7XA2nY5GfdAFycPLBdUDOUtdQIVoMf
 
 Chris Albon (Chief Data Scientist at BRCK) Tutorials (used by Friedrich in his presentation):
 [Data Wrangling and Visualization Tutorials](https://chrisalbon.com/)
+
+Code4Lib article on "Usability Analysis of the Big Ten Academic Alliance Geoportal: Findings and Recommendations for Improvement of the User Experience":
+http://journal.code4lib.org/articles/12932
